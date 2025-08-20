@@ -1,0 +1,25 @@
+#counter-container{
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    align-items: center;
+}
+
+#counter-value{
+    font-size: 4rem;
+    margin: 20px 0;
+}
+
+.counter-button{
+    background-color: transparent;
+    border: none;
+    color: inherit;
+    cursor: pointer;
+    font-size: 2rem;
+    transition: transform 0.2s, color 0.2s;
+}
+
+.counter-button:hover{
+    color: #61dafb;
+    transform: scale(1.3);
+}

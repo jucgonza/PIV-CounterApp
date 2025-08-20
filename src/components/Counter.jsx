@@ -16,9 +16,9 @@ function Counter() {
 
     return (
         <div id="counter-container">
-            <button onClick={incrementCounter}>&#x25B2;</button>
+            <button id="counter-up" className="counter-button" onClick={incrementCounter}>&#x25B2;</button>
             <span id="counter-value">{count}</span>
-            <button onClick={decreaseCounter}>&#9660;</button>
+            <button id="counter-down" className="counter-button" onClick={decreaseCounter}>&#9660;</button>
         </div>
     )
 }
