@@ -17,12 +17,19 @@ function Counter() {
         window.localStorage.setItem('counterValue', count - 1);
     }
 
-    // Renders the counter component with buttons to incremente and decrement the value
+    // Function to reset the counter to zero and update localStorage
+    const resetCounter = () => {
+        setCount(0);
+        window.localStorage.setItem('counterValue', 0); 
+    }
+
+    // Renders the counter component with buttons to incremente, decrement and reset the value
     return (
         <div id="counter-container">
             <button id="counter-up" className="counter-button" onClick={incrementCounter}>&#x25B2;</button>
             <span id="counter-value">{count}</span>
             <button id="counter-down" className="counter-button" onClick={decreaseCounter}>&#9660;</button>
+            <button id="counter-reset" className="counter-button" onClick={resetCounter}>&#8634;</button>
         </div>
     )
 }

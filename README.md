@@ -1,12 +1,12 @@
 # React Counter App
 
-A simple counter application built with React. This app allows users to increment, decrement, and reset a counter (Coming soon).
+A simple counter application built with React. This app allows users to increment, decrement, and reset a counter.
 
 ## 🚀 Features
 
 - Increment the counter
 - Decrement the counter
-- Reset the counter (Coming soon)
+- Reset the counter
 
 ## 🎨 Design
 
