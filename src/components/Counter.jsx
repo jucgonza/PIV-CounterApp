@@ -25,11 +25,11 @@ function Counter() {
 
     // Renders the counter component with buttons to incremente, decrement and reset the value
     return (
-        <div id="counter-container">
+        <div id="counter-container" className="flex flex-col items-center">
             <button id="counter-up" className="counter-button" onClick={incrementCounter}>&#x25B2;</button>
-            <span id="counter-value">{count}</span>
+            <span id="counter-value" className="my-2">{count}</span>
             <button id="counter-down" className="counter-button" onClick={decreaseCounter}>&#9660;</button>
-            <button id="counter-reset" className="counter-button" onClick={resetCounter}>&#8634;</button>
+            <button id="counter-reset" className="counter-button mt-3" onClick={resetCounter}>&#8634;</button>
         </div>
     )
 }

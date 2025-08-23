@@ -40,6 +40,7 @@ npm run dev
 
 - [React](https://react.dev/)
 - [Vite](https://vite.dev/)
+- [Tailwind](https://tailwindcss.com/)
 
 ## 📄 License
 

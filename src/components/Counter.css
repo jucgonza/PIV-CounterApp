@@ -1,14 +1,10 @@
 /* Counter main styles */
 #counter-container{
-    display: flex;
-    flex-direction: column;
     width: 300px;
-    align-items: center;
 }
 
 #counter-value{
     font-size: 4rem;
-    margin: 20px 0;
 }
 
 .counter-button{
